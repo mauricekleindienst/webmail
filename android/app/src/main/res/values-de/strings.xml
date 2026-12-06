@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="login_title">Am Mailserver anmelden</string>
+    <string name="login_subtitle">JMAP-Webmail für Stalwart Mail Server</string>
+    <string name="server_url">Server-URL</string>
+    <string name="server_hint">mail.example.com</string>
+    <string name="username">Benutzername oder E-Mail</string>
+    <string name="password">Passwort</string>
+    <string name="sign_in">Anmelden</string>
+    <string name="sign_out">Abmelden</string>
+    <string name="connecting">Verbinde…</string>
+    <string name="mailboxes">Postfächer</string>
+    <string name="search">E-Mails durchsuchen</string>
+    <string name="empty_mailbox">Keine Nachrichten</string>
+    <string name="no_subject">(kein Betreff)</string>
+    <string name="compose">Verfassen</string>
+    <string name="reply">Antworten</string>
+    <string name="reply_all">Allen antworten</string>
+    <string name="forward">Weiterleiten</string>
+    <string name="delete">Löschen</string>
+    <string name="archive">Archivieren</string>
+    <string name="mark_unread">Als ungelesen markieren</string>
+    <string name="star">Markieren</string>
+    <string name="back">Zurück</string>
+    <string name="from">Von</string>
+    <string name="to">An</string>
+    <string name="cc">Cc</string>
+    <string name="bcc">Bcc</string>
+    <string name="subject">Betreff</string>
+    <string name="body">Nachricht</string>
+    <string name="send">Senden</string>
+    <string name="sending">Wird gesendet…</string>
+    <string name="sent">Nachricht gesendet</string>
+    <string name="no_recipient">Mindestens einen Empfänger angeben</string>
+    <string name="attachments">Anhänge</string>
+    <string name="download_started">Download gestartet</string>
+    <string name="load_remote_images">Externe Bilder laden</string>
+    <string name="remote_images_blocked">Externe Bilder werden zum Schutz deiner Privatsphäre blockiert.</string>
+    <string name="retry">Erneut versuchen</string>
+    <string name="source_code">Quellcode (AGPL-3.0)</string>
+</resources>

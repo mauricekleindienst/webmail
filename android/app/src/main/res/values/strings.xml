@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bulwark</string>
+    <string name="login_title">Sign in to your mail server</string>
+    <string name="login_subtitle">JMAP webmail for Stalwart Mail Server</string>
+    <string name="server_url">Server URL</string>
+    <string name="server_hint">mail.example.com</string>
+    <string name="username">Username or email</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign in</string>
+    <string name="sign_out">Sign out</string>
+    <string name="connecting">Connecting…</string>
+    <string name="mailboxes">Mailboxes</string>
+    <string name="search">Search mail</string>
+    <string name="empty_mailbox">No messages here</string>
+    <string name="no_subject">(no subject)</string>
+    <string name="compose">Compose</string>
+    <string name="reply">Reply</string>
+    <string name="reply_all">Reply all</string>
+    <string name="forward">Forward</string>
+    <string name="delete">Delete</string>
+    <string name="archive">Archive</string>
+    <string name="mark_unread">Mark as unread</string>
+    <string name="star">Star</string>
+    <string name="back">Back</string>
+    <string name="from">From</string>
+    <string name="to">To</string>
+    <string name="cc">Cc</string>
+    <string name="bcc">Bcc</string>
+    <string name="subject">Subject</string>
+    <string name="body">Message</string>
+    <string name="send">Send</string>
+    <string name="sending">Sending…</string>
+    <string name="sent">Message sent</string>
+    <string name="no_recipient">Add at least one recipient</string>
+    <string name="attachments">Attachments</string>
+    <string name="download_started">Download started</string>
+    <string name="load_remote_images">Load remote images</string>
+    <string name="remote_images_blocked">Remote images are blocked to protect your privacy.</string>
+    <string name="retry">Retry</string>
+    <string name="source_code">Source code (AGPL-3.0)</string>
+</resources>
